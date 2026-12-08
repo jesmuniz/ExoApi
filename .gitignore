@@ -1,0 +1,25 @@
+
+# Arquivos de compilação
+bin/
+obj/
+
+# Configurações locais do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivos de ambiente e segredos
+.env
+.env.*
+secrets.json
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
