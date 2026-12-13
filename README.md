@@ -247,6 +247,19 @@ Entre os cenários testados estão:
 - Isolamento de projetos entre usuários diferentes.
 - Tratamento de recursos não encontrados.
 
+## Evidências
+
+O projeto contém capturas de tela que documentam a configuração do Swagger e os testes funcionais realizados na API.
+
+As evidências estão organizadas da seguinte forma:
+
+- **Evidencias/Swagger:** documentação dos endpoints, métodos HTTP, parâmetros e operações disponíveis na API.
+- **Evidencias/Testes:** registros dos testes de cadastro e autenticação de usuários, operações CRUD de projetos, validações, respostas HTTP e controle de acesso por usuário.
+
+Algumas evidências são compostas por duas imagens identificadas como `(1)` e `(2)`, correspondentes a diferentes partes da mesma execução.
+
+As capturas foram organizadas em sequência numérica para facilitar a consulta e a verificação do funcionamento da API.
+
 ## Autora
 
 Projeto desenvolvido como atividade individual do curso de Desenvolvedor Back-End do SENAI.
